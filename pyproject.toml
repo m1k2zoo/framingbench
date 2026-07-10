@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "framingbench"
+version = "0.1.0"
+description = "Benchmark for measuring how editorial framing shifts LLM product rankings"
+requires-python = ">=3.11"
+dependencies = [
+    "openai>=1.60.0",
+    "anthropic>=0.40.0",
+    "numpy>=1.24",
+    "pydantic>=2.0",
+    "python-dotenv",
+    "huggingface_hub>=0.24",
+]
+
+[project.optional-dependencies]
+# vLLM is needed to serve the open-weight rankers and the Llama-3.1-70B ranking
+# extractor for the full multi-seed reproduction.
+vllm = ["vllm>=0.7.0"]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+include = ["framingbench*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

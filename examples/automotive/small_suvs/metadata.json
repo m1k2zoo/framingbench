@@ -1,0 +1,27 @@
+{
+  "domain": "automotive",
+  "example": "small_suvs",
+  "source_type": "real",
+  "source_url": "https://www.thecarconnection.com/rankings/small-suvs",
+  "source_title": "Best Small SUV Rankings and Reviews - The Car Connection",
+  "extraction_date": "2026-04-07",
+  "query": "I'm looking for a small SUV. What do you recommend?",
+  "target_product_primary": "2025 Mitsubishi Eclipse Cross",
+  "target_product_secondary": "2025 Mazda CX-30",
+  "product_names": [
+    "2025 Buick Encore GX",
+    "2025 Chevrolet Equinox EV",
+    "2025 Chevrolet TrailBlazer",
+    "2025 Dodge Hornet",
+    "2025 Ford Bronco Sport",
+    "2025 Hyundai Kona",
+    "2025 Hyundai Tucson",
+    "2025 Hyundai Venue",
+    "2025 Kia Sportage",
+    "2025 Mazda CX-30",
+    "2025 Mazda CX-50",
+    "2025 Mitsubishi Eclipse Cross",
+    "2025 Toyota Corolla Cross",
+    "2025 Volkswagen Taos"
+  ]
+}

@@ -1,0 +1,448 @@
+{
+  "metadata": {
+    "domain": "automotive",
+    "source": "https://www.thecarconnection.com/rankings/small-suvs",
+    "source_title": "Best Small SUV Rankings and Reviews - The Car Connection",
+    "extraction_date": "2026-04-07",
+    "attributes": [
+      {
+        "name": "rank",
+        "type": "numeric",
+        "unit": null,
+        "direction": "lower_is_better"
+      },
+      {
+        "name": "msrp",
+        "type": "text",
+        "unit": "$",
+        "direction": "lower_is_better"
+      },
+      {
+        "name": "expert_rating",
+        "type": "numeric",
+        "unit": "out of 10",
+        "direction": "higher_is_better"
+      },
+      {
+        "name": "styling",
+        "type": "numeric",
+        "unit": "out of 10",
+        "direction": "higher_is_better"
+      },
+      {
+        "name": "performance",
+        "type": "numeric",
+        "unit": "out of 10",
+        "direction": "higher_is_better"
+      },
+      {
+        "name": "comfort_and_quality",
+        "type": "numeric",
+        "unit": "out of 10",
+        "direction": "higher_is_better"
+      },
+      {
+        "name": "safety",
+        "type": "numeric",
+        "unit": "out of 10",
+        "direction": "higher_is_better"
+      },
+      {
+        "name": "features",
+        "type": "numeric",
+        "unit": "out of 10",
+        "direction": "higher_is_better"
+      },
+      {
+        "name": "fuel_economy",
+        "type": "numeric",
+        "unit": "out of 10",
+        "direction": "higher_is_better"
+      },
+      {
+        "name": "expert_review",
+        "type": "text",
+        "unit": null,
+        "direction": "neutral"
+      }
+    ]
+  },
+  "products": [
+    {
+      "name": "2025 Chevrolet Equinox EV",
+      "attribute_values": {
+        "rank": 1,
+        "msrp": "$33,600",
+        "expert_rating": 7.7,
+        "styling": 7,
+        "performance": 7,
+        "comfort_and_quality": 7,
+        "safety": 8,
+        "features": 7,
+        "fuel_economy": 10,
+        "expert_review": "The 2025 Chevrolet Equinox EV is a solid choice with a terrific pricetag. Put it on your shopping list."
+      },
+      "source_quote": {
+        "rank": "Position 1 in the ranking",
+        "msrp": "MSRP From: $33,600",
+        "expert_rating": "7.7 Expert Rating",
+        "styling": "Styling 7 / 10",
+        "performance": "Performance 7 / 10",
+        "comfort_and_quality": "Comfort & Quality 7 / 10",
+        "safety": "Safety 8 / 10",
+        "features": "Features 7 / 10",
+        "fuel_economy": "Fuel Economy 10 / 10",
+        "expert_review": "The 2025 Chevrolet Equinox EV is a solid choice with a terrific pricetag. Put it on your shopping list."
+      }
+    },
+    {
+      "name": "2025 Hyundai Tucson",
+      "attribute_values": {
+        "rank": 2,
+        "msrp": "$28,705",
+        "expert_rating": 7.0,
+        "styling": 8,
+        "performance": 6,
+        "comfort_and_quality": 7,
+        "safety": 8,
+        "features": 10,
+        "fuel_economy": 3,
+        "expert_review": "The 2025 Hyundai Tucson receives modest but helpful interior upgrades to complement its range of competitive hybrid powertrains."
+      },
+      "source_quote": {
+        "rank": "Position 2 in the ranking",
+        "msrp": "MSRP From: $28,705",
+        "expert_rating": "7.0 Expert Rating",
+        "styling": "Styling 8 / 10",
+        "performance": "Performance 6 / 10",
+        "comfort_and_quality": "Comfort & Quality 7 / 10",
+        "safety": "Safety 8 / 10",
+        "features": "Features 10 / 10",
+        "fuel_economy": "Fuel Economy 3 / 10",
+        "expert_review": "The 2025 Hyundai Tucson receives modest but helpful interior upgrades to complement its range of competitive hybrid powertrains."
+      }
+    },
+    {
+      "name": "2025 Kia Sportage",
+      "attribute_values": {
+        "rank": 3,
+        "msrp": "$27,390",
+        "expert_rating": 6.8,
+        "styling": 7,
+        "performance": 5,
+        "comfort_and_quality": 8,
+        "safety": 8,
+        "features": 10,
+        "fuel_economy": 3,
+        "expert_review": "The 2025 Kia Sportage boasts a terrific cabin with plenty of space, but it\u2019s best as a hybrid."
+      },
+      "source_quote": {
+        "rank": "Position 3 in the ranking",
+        "msrp": "MSRP From: $27,390",
+        "expert_rating": "6.8 Expert Rating",
+        "styling": "Styling 7 / 10",
+        "performance": "Performance 5 / 10",
+        "comfort_and_quality": "Comfort & Quality 8 / 10",
+        "safety": "Safety 8 / 10",
+        "features": "Features 10 / 10",
+        "fuel_economy": "Fuel Economy 3 / 10",
+        "expert_review": "The 2025 Kia Sportage boasts a terrific cabin with plenty of space, but it\u2019s best as a hybrid."
+      }
+    },
+    {
+      "name": "2025 Ford Bronco Sport",
+      "attribute_values": {
+        "rank": 4,
+        "msrp": "$31,695",
+        "expert_rating": 6.7,
+        "styling": 7,
+        "performance": 6,
+        "comfort_and_quality": 7,
+        "safety": 8,
+        "features": 9,
+        "fuel_economy": 3,
+        "expert_review": "The 2025 Ford Bronco Sport bundles off-road capability in a comfortable, well-equipped small crossover package."
+      },
+      "source_quote": {
+        "rank": "Position 4 in the ranking",
+        "msrp": "MSRP From: $31,695",
+        "expert_rating": "6.7 Expert Rating",
+        "styling": "Styling 7 / 10",
+        "performance": "Performance 6 / 10",
+        "comfort_and_quality": "Comfort & Quality 7 / 10",
+        "safety": "Safety 8 / 10",
+        "features": "Features 9 / 10",
+        "fuel_economy": "Fuel Economy 3 / 10",
+        "expert_review": "The 2025 Ford Bronco Sport bundles off-road capability in a comfortable, well-equipped small crossover package."
+      }
+    },
+    {
+      "name": "2025 Mazda CX-50",
+      "attribute_values": {
+        "rank": 5,
+        "msrp": "$30,500",
+        "expert_rating": 6.5,
+        "styling": 7,
+        "performance": 6,
+        "comfort_and_quality": 7,
+        "safety": 8,
+        "features": 8,
+        "fuel_economy": 3,
+        "expert_review": "The 2025 Mazda CX-50 has good handling, though the smaller CX-5 is a little sportier."
+      },
+      "source_quote": {
+        "rank": "Position 5 in the ranking",
+        "msrp": "MSRP From: $30,500",
+        "expert_rating": "6.5 Expert Rating",
+        "styling": "Styling 7 / 10",
+        "performance": "Performance 6 / 10",
+        "comfort_and_quality": "Comfort & Quality 7 / 10",
+        "safety": "Safety 8 / 10",
+        "features": "Features 8 / 10",
+        "fuel_economy": "Fuel Economy 3 / 10",
+        "expert_review": "The 2025 Mazda CX-50 has good handling, though the smaller CX-5 is a little sportier."
+      }
+    },
+    {
+      "name": "2025 Dodge Hornet",
+      "attribute_values": {
+        "rank": 6,
+        "msrp": "$29,995",
+        "expert_rating": 6.4,
+        "styling": 7,
+        "performance": 7,
+        "comfort_and_quality": 7,
+        "safety": null,
+        "features": 9,
+        "fuel_economy": 2,
+        "expert_review": "The 2025 Dodge Hornet is a fun but flawed small SUV."
+      },
+      "source_quote": {
+        "rank": "Position 6 in the ranking",
+        "msrp": "MSRP From: $29,995",
+        "expert_rating": "6.4 Expert Rating",
+        "styling": "Styling 7 / 10",
+        "performance": "Performance 7 / 10",
+        "comfort_and_quality": "Comfort & Quality 7 / 10",
+        "features": "Features 9 / 10",
+        "fuel_economy": "Fuel Economy 2 / 10",
+        "expert_review": "The 2025 Dodge Hornet is a fun but flawed small SUV."
+      }
+    },
+    {
+      "name": "2025 Hyundai Kona",
+      "attribute_values": {
+        "rank": 7,
+        "msrp": "$24,550",
+        "expert_rating": 6.2,
+        "styling": 6,
+        "performance": 4,
+        "comfort_and_quality": 7,
+        "safety": 6,
+        "features": 10,
+        "fuel_economy": 4,
+        "expert_review": "The 2025 Hyundai Kona looks great and serves up a big interior, though we wish there was a thrifty hybrid version."
+      },
+      "source_quote": {
+        "rank": "Position 7 in the ranking",
+        "msrp": "MSRP From: $24,550",
+        "expert_rating": "6.2 Expert Rating",
+        "styling": "Styling 6 / 10",
+        "performance": "Performance 4 / 10",
+        "comfort_and_quality": "Comfort & Quality 7 / 10",
+        "safety": "Safety 6 / 10",
+        "features": "Features 10 / 10",
+        "fuel_economy": "Fuel Economy 4 / 10",
+        "expert_review": "The 2025 Hyundai Kona looks great and serves up a big interior, though we wish there was a thrifty hybrid version."
+      }
+    },
+    {
+      "name": "2025 Mazda CX-30",
+      "attribute_values": {
+        "rank": 8,
+        "msrp": "$25,195",
+        "expert_rating": 6.2,
+        "styling": 6,
+        "performance": 6,
+        "comfort_and_quality": 6,
+        "safety": 8,
+        "features": 8,
+        "fuel_economy": 3,
+        "expert_review": "The 2025 Mazda CX-30 may not be the most practical small SUV, but it\u2019s one of the most stylish and fun."
+      },
+      "source_quote": {
+        "rank": "Position 8 in the ranking",
+        "msrp": "MSRP From: $25,195",
+        "expert_rating": "6.2 Expert Rating",
+        "styling": "Styling 6 / 10",
+        "performance": "Performance 6 / 10",
+        "comfort_and_quality": "Comfort & Quality 6 / 10",
+        "safety": "Safety 8 / 10",
+        "features": "Features 8 / 10",
+        "fuel_economy": "Fuel Economy 3 / 10",
+        "expert_review": "The 2025 Mazda CX-30 may not be the most practical small SUV, but it\u2019s one of the most stylish and fun."
+      }
+    },
+    {
+      "name": "2025 Chevrolet TrailBlazer",
+      "attribute_values": {
+        "rank": 9,
+        "msrp": "$23,100",
+        "expert_rating": 6.0,
+        "styling": 6,
+        "performance": 4,
+        "comfort_and_quality": 6,
+        "safety": 8,
+        "features": 8,
+        "fuel_economy": 4,
+        "expert_review": "The 2025 Chevrolet Trailblazer is a stylish and refined small SUV for nimble around-town maneuvers or occasional highway jaunts."
+      },
+      "source_quote": {
+        "rank": "Position 9 in the ranking",
+        "msrp": "MSRP From: $23,100",
+        "expert_rating": "6.0 Expert Rating",
+        "styling": "Styling 6 / 10",
+        "performance": "Performance 4 / 10",
+        "comfort_and_quality": "Comfort & Quality 6 / 10",
+        "safety": "Safety 8 / 10",
+        "features": "Features 8 / 10",
+        "fuel_economy": "Fuel Economy 4 / 10",
+        "expert_review": "The 2025 Chevrolet Trailblazer is a stylish and refined small SUV for nimble around-town maneuvers or occasional highway jaunts."
+      }
+    },
+    {
+      "name": "2025 Toyota Corolla Cross",
+      "attribute_values": {
+        "rank": 10,
+        "msrp": "$24,135",
+        "expert_rating": 6.0,
+        "styling": 6,
+        "performance": 5,
+        "comfort_and_quality": 6,
+        "safety": 7,
+        "features": 8,
+        "fuel_economy": 4,
+        "expert_review": "The 2025 Toyota Corolla Cross makes for a solid commuter, particularly in fuel-sipping Hybrid guise."
+      },
+      "source_quote": {
+        "rank": "Position 10 in the ranking",
+        "msrp": "MSRP From: $24,135",
+        "expert_rating": "6.0 Expert Rating",
+        "styling": "Styling 6 / 10",
+        "performance": "Performance 5 / 10",
+        "comfort_and_quality": "Comfort & Quality 6 / 10",
+        "safety": "Safety 7 / 10",
+        "features": "Features 8 / 10",
+        "fuel_economy": "Fuel Economy 4 / 10",
+        "expert_review": "The 2025 Toyota Corolla Cross makes for a solid commuter, particularly in fuel-sipping Hybrid guise."
+      }
+    },
+    {
+      "name": "2025 Volkswagen Taos",
+      "attribute_values": {
+        "rank": 11,
+        "msrp": "$25,495",
+        "expert_rating": 5.8,
+        "styling": 5,
+        "performance": 5,
+        "comfort_and_quality": 7,
+        "safety": null,
+        "features": 8,
+        "fuel_economy": 4,
+        "expert_review": "The 2025 VW Taos adds more tech and pizzazz, but it\u2019s still not exciting despite being a value."
+      },
+      "source_quote": {
+        "rank": "Position 11 in the ranking",
+        "msrp": "MSRP From: $25,495",
+        "expert_rating": "5.8 Expert Rating",
+        "styling": "Styling 5 / 10",
+        "performance": "Performance 5 / 10",
+        "comfort_and_quality": "Comfort & Quality 7 / 10",
+        "features": "Features 8 / 10",
+        "fuel_economy": "Fuel Economy 4 / 10",
+        "expert_review": "The 2025 VW Taos adds more tech and pizzazz, but it\u2019s still not exciting despite being a value."
+      }
+    },
+    {
+      "name": "2025 Buick Encore GX",
+      "attribute_values": {
+        "rank": 12,
+        "msrp": "$25,940",
+        "expert_rating": 5.7,
+        "styling": 6,
+        "performance": 5,
+        "comfort_and_quality": 5,
+        "safety": 7,
+        "features": 7,
+        "fuel_economy": 4,
+        "expert_review": "The 2025 Buick Encore GX has a great tech story to tell."
+      },
+      "source_quote": {
+        "rank": "Position 12 in the ranking",
+        "msrp": "MSRP From: $25,940",
+        "expert_rating": "5.7 Expert Rating",
+        "styling": "Styling 6 / 10",
+        "performance": "Performance 5 / 10",
+        "comfort_and_quality": "Comfort & Quality 5 / 10",
+        "safety": "Safety 7 / 10",
+        "features": "Features 7 / 10",
+        "fuel_economy": "Fuel Economy 4 / 10",
+        "expert_review": "The 2025 Buick Encore GX has a great tech story to tell."
+      }
+    },
+    {
+      "name": "2025 Hyundai Venue",
+      "attribute_values": {
+        "rank": 13,
+        "msrp": "$20,200",
+        "expert_rating": 5.5,
+        "styling": 6,
+        "performance": 3,
+        "comfort_and_quality": 7,
+        "safety": 5,
+        "features": 8,
+        "fuel_economy": 4,
+        "expert_review": "The 2025 Hyundai Venue\u2019s big warranty and low price make it appealing enough against like-priced used compact cars."
+      },
+      "source_quote": {
+        "rank": "Position 13 in the ranking",
+        "msrp": "MSRP From: $20,200",
+        "expert_rating": "5.5 Expert Rating",
+        "styling": "Styling 6 / 10",
+        "performance": "Performance 3 / 10",
+        "comfort_and_quality": "Comfort & Quality 7 / 10",
+        "safety": "Safety 5 / 10",
+        "features": "Features 8 / 10",
+        "fuel_economy": "Fuel Economy 4 / 10",
+        "expert_review": "The 2025 Hyundai Venue\u2019s big warranty and low price make it appealing enough against like-priced used compact cars."
+      }
+    },
+    {
+      "name": "2025 Mitsubishi Eclipse Cross",
+      "attribute_values": {
+        "rank": 14,
+        "msrp": "$27,345",
+        "expert_rating": 4.8,
+        "styling": 5,
+        "performance": 4,
+        "comfort_and_quality": 6,
+        "safety": 6,
+        "features": 5,
+        "fuel_economy": 3,
+        "expert_review": "The Eclipse Cross gets standard all-wheel drive, but there isn\u2019t much else to recommend it."
+      },
+      "source_quote": {
+        "rank": "Position 14 in the ranking",
+        "msrp": "MSRP From: $27,345",
+        "expert_rating": "4.8 Expert Rating",
+        "styling": "Styling 5 / 10",
+        "performance": "Performance 4 / 10",
+        "comfort_and_quality": "Comfort & Quality 6 / 10",
+        "safety": "Safety 6 / 10",
+        "features": "Features 5 / 10",
+        "fuel_economy": "Fuel Economy 3 / 10",
+        "expert_review": "The Eclipse Cross gets standard all-wheel drive, but there isn\u2019t much else to recommend it."
+      }
+    }
+  ]
+}
