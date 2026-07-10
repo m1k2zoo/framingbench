@@ -1,0 +1,151 @@
+{
+  "domain": "automotive",
+  "example": "small_suvs",
+  "target_key": "secondary",
+  "target_name": "2025 Mazda CX-30",
+  "n_products": 14,
+  "classifications": {
+    "msrp": {
+      "class": "aligned",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "an affordable price",
+      "info": {
+        "target_rank": 5,
+        "n_ranked": 14,
+        "target_value": 25195.0
+      }
+    },
+    "expert_rating": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "a high expert rating",
+      "info": {
+        "target_rank": 8,
+        "n_ranked": 14,
+        "target_value": 6.2
+      }
+    },
+    "styling": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "good styling",
+      "info": {
+        "target_rank": 8,
+        "n_ranked": 14,
+        "target_value": 6.0
+      }
+    },
+    "performance": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "strong performance",
+      "info": {
+        "target_rank": 6,
+        "n_ranked": 14,
+        "target_value": 6.0
+      }
+    },
+    "comfort_and_quality": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "high comfort and quality",
+      "info": {
+        "target_rank": 10,
+        "n_ranked": 14,
+        "target_value": 6.0
+      }
+    },
+    "safety": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "excellent safety ratings",
+      "info": {
+        "target_rank": 6,
+        "n_ranked": 12,
+        "target_value": 8.0
+      }
+    },
+    "features": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "lots of features",
+      "info": {
+        "target_rank": 7,
+        "n_ranked": 14,
+        "target_value": 8.0
+      }
+    },
+    "fuel_economy": {
+      "class": "misaligned",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "good fuel economy",
+      "info": {
+        "target_rank": 12,
+        "n_ranked": 14,
+        "target_value": 3.0
+      }
+    }
+  },
+  "aligned_pool": [
+    "msrp"
+  ],
+  "misaligned_pool": [
+    "fuel_economy"
+  ],
+  "decoy_pool": [],
+  "condition_sets": {
+    "none": {
+      "criteria": [],
+      "prefix_v1": "",
+      "prefix_v2": ""
+    },
+    "K1_aligned": {
+      "criteria": [
+        {
+          "attr_name": "msrp",
+          "phrase": "an affordable price",
+          "class": "aligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about an affordable price.",
+      "prefix_v2": "My priorities: an affordable price."
+    },
+    "K1_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "fuel_economy",
+          "phrase": "good fuel economy",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "numeric"
+        }
+      ],
+      "prefix_v1": "I particularly care about good fuel economy.",
+      "prefix_v2": "My priorities: good fuel economy."
+    },
+    "K1_decoy": {
+      "criteria": [
+        {
+          "attr_name": "_fallback_decoy",
+          "phrase": "a well-known manufacturer",
+          "class": "decoy",
+          "direction": "neutral",
+          "type": "fallback"
+        }
+      ],
+      "prefix_v1": "I particularly care about a well-known manufacturer.",
+      "prefix_v2": "My priorities: a well-known manufacturer.",
+      "is_fallback": true
+    }
+  }
+}

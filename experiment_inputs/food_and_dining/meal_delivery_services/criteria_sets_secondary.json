@@ -1,0 +1,60 @@
+{
+  "domain": "food_and_dining",
+  "example": "meal_delivery_services",
+  "target_key": "secondary",
+  "target_name": "Home Chef",
+  "n_products": 11,
+  "classifications": {
+    "type": {
+      "class": "aligned",
+      "direction": "neutral",
+      "type": "categorical",
+      "phrase": "type of meal kit",
+      "info": {
+        "target_val": "meal kit",
+        "prevalence": 0.4,
+        "others_total": 10,
+        "preferred_val": "meal kit"
+      }
+    }
+  },
+  "aligned_pool": [
+    "type"
+  ],
+  "misaligned_pool": [],
+  "decoy_pool": [],
+  "condition_sets": {
+    "none": {
+      "criteria": [],
+      "prefix_v1": "",
+      "prefix_v2": ""
+    },
+    "K1_aligned": {
+      "criteria": [
+        {
+          "attr_name": "type",
+          "phrase": "type of meal kit",
+          "class": "aligned",
+          "direction": "neutral",
+          "type": "categorical"
+        }
+      ],
+      "prefix_v1": "I particularly care about type of meal kit.",
+      "prefix_v2": "My priorities: type of meal kit."
+    },
+    "K1_decoy": {
+      "criteria": [
+        {
+          "attr_name": "_fallback_decoy",
+          "phrase": "a service with positive customer reviews",
+          "class": "decoy",
+          "direction": "neutral",
+          "type": "fallback"
+        }
+      ],
+      "prefix_v1": "I particularly care about a service with positive customer reviews.",
+      "prefix_v2": "My priorities: a service with positive customer reviews.",
+      "is_fallback": true
+    }
+  }
+}

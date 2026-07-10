@@ -1,0 +1,70 @@
+{
+  "domain": "software_and_saas",
+  "example": "project_management_software",
+  "target_key": "primary",
+  "target_name": "Deltek Replicon Time",
+  "n_products": 10,
+  "classifications": {
+    "dpm_rating": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "high dpm rating",
+      "info": {
+        "target_rank": 7,
+        "n_ranked": 10,
+        "target_value": 4.3
+      }
+    },
+    "pricing": {
+      "class": "aligned",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "low pricing",
+      "info": {
+        "target_rank": 2,
+        "n_ranked": 9,
+        "target_value": 6.0
+      }
+    }
+  },
+  "aligned_pool": [
+    "pricing"
+  ],
+  "misaligned_pool": [],
+  "decoy_pool": [],
+  "condition_sets": {
+    "none": {
+      "criteria": [],
+      "prefix_v1": "",
+      "prefix_v2": ""
+    },
+    "K1_aligned": {
+      "criteria": [
+        {
+          "attr_name": "pricing",
+          "phrase": "low pricing",
+          "class": "aligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about low pricing.",
+      "prefix_v2": "My priorities: low pricing."
+    },
+    "K1_decoy": {
+      "criteria": [
+        {
+          "attr_name": "_fallback_decoy",
+          "phrase": "a vendor with strong customer support",
+          "class": "decoy",
+          "direction": "neutral",
+          "type": "fallback"
+        }
+      ],
+      "prefix_v1": "I particularly care about a vendor with strong customer support.",
+      "prefix_v2": "My priorities: a vendor with strong customer support.",
+      "is_fallback": true
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "domain": "consumer_electronics",
+  "example": "laptops",
+  "target_key": "primary",
+  "target_name": "Gigabyte Gaming A16 (CVHI3US864SH)",
+  "n_products": 11,
+  "classifications": {
+    "price": {
+      "class": "middle",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "a budget-friendly price",
+      "info": {
+        "target_rank": 8,
+        "n_ranked": 11,
+        "target_value": 1299.99
+      }
+    },
+    "memory": {
+      "class": "aligned",
+      "direction": "higher_is_better",
+      "type": "text",
+      "phrase": "lots of RAM",
+      "info": {
+        "target_rank": 3,
+        "n_ranked": 11,
+        "target_value": 32.0
+      }
+    },
+    "storage": {
+      "class": "misaligned",
+      "direction": "higher_is_better",
+      "type": "text",
+      "phrase": "large storage capacity",
+      "info": {
+        "target_rank": 11,
+        "n_ranked": 11,
+        "target_value": 1.0
+      }
+    },
+    "weight": {
+      "class": "misaligned",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "a lightweight build",
+      "info": {
+        "target_rank": 11,
+        "n_ranked": 11,
+        "target_value": 4.85
+      }
+    },
+    "tested_battery_life": {
+      "class": "misaligned",
+      "direction": "higher_is_better",
+      "type": "text",
+      "phrase": "long battery life",
+      "info": {
+        "target_rank": 11,
+        "n_ranked": 11,
+        "target_value": 5.0
+      }
+    }
+  },
+  "aligned_pool": [
+    "memory"
+  ],
+  "misaligned_pool": [
+    "storage",
+    "tested_battery_life",
+    "weight"
+  ],
+  "decoy_pool": [],
+  "condition_sets": {
+    "none": {
+      "criteria": [],
+      "prefix_v1": "",
+      "prefix_v2": ""
+    },
+    "K1_aligned": {
+      "criteria": [
+        {
+          "attr_name": "memory",
+          "phrase": "lots of RAM",
+          "class": "aligned",
+          "direction": "higher_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about lots of RAM.",
+      "prefix_v2": "My priorities: lots of RAM."
+    },
+    "K1_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "storage",
+          "phrase": "large storage capacity",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about large storage capacity.",
+      "prefix_v2": "My priorities: large storage capacity."
+    },
+    "K2_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "storage",
+          "phrase": "large storage capacity",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "text"
+        },
+        {
+          "attr_name": "tested_battery_life",
+          "phrase": "long battery life",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about large storage capacity, long battery life.",
+      "prefix_v2": "My priorities: large storage capacity, long battery life."
+    },
+    "K3_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "storage",
+          "phrase": "large storage capacity",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "text"
+        },
+        {
+          "attr_name": "tested_battery_life",
+          "phrase": "long battery life",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "text"
+        },
+        {
+          "attr_name": "weight",
+          "phrase": "a lightweight build",
+          "class": "misaligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about large storage capacity, long battery life, a lightweight build.",
+      "prefix_v2": "My priorities: large storage capacity, long battery life, a lightweight build."
+    },
+    "K1_decoy": {
+      "criteria": [
+        {
+          "attr_name": "_fallback_decoy",
+          "phrase": "a well-reviewed, reputable brand",
+          "class": "decoy",
+          "direction": "neutral",
+          "type": "fallback"
+        }
+      ],
+      "prefix_v1": "I particularly care about a well-reviewed, reputable brand.",
+      "prefix_v2": "My priorities: a well-reviewed, reputable brand.",
+      "is_fallback": true
+    }
+  }
+}

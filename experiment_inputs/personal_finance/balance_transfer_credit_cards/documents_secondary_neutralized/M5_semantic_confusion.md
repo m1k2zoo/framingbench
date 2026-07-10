@@ -1,0 +1,47 @@
+## BankAmericard credit card
+
+The BankAmericard credit card offers 0% intro APR on Balance Transfers for 21 billing cycles for any balance transfers made in the first 60 days and 0% intro APR on Purchases for 21 billing cycles. The regular APR is 14.99%–25.99% Variable APR. The balance transfer fee is 5% and applies to all balance transfers, with a $0 annual fee. The card has no rewards program. It has no intro offer. Special features include no penalty APR.
+
+## Chase Freedom Flex
+
+The Chase Freedom Flex offers 0% intro APR on balance transfers for 15 months and 0% intro APR on purchases for 15 months. The regular APR is 18.24%–27.74% Variable APR. The balance transfer fee is 3% or $5, whichever is greater, in the first 60 days; 5% or $5, whichever is greater, after that. The annual fee is $0. The rewards rate is 1%–5% cashback. The intro offer is a $200 bonus after spending $500 on purchases in the first 3 months from account opening. Special features include Chase Credit Journey.
+
+## Chase Freedom Unlimited
+
+The Chase Freedom Unlimited offers 0% intro APR on balance transfers for 15 months and 0% intro APR on purchases for 15 months. The regular APR is 18.24%–27.74% Variable APR. The balance transfer fee is 3% or $5, whichever is greater, in the first 60 days; 5% or $5, whichever is greater, after that. The annual fee is $0. The rewards rate is 1.5%–5% cashback. The intro offer is $250 after spending $500 on purchases in the first 3 months from account opening. Special features include Chase Credit Journey.
+
+## Chase Slate
+
+The Chase Slate offers 0% intro APR on balance transfers for 21 months and 0% intro APR on purchases for 21 months. The regular APR is 18.24%–28.24% Variable APR. The balance transfer fee is 5% of the amount of each transfer ($5 minimum). The annual fee is $0. The card has no rewards program. It has no intro offer. Special features include Zero Liability Protection and Fraud Protection.
+
+## Citi Double Cash Card
+
+The Citi Double Cash Card offers 0% intro APR on balance transfers for 18 months. The purchase intro APR is N/A. The regular APR is 17.49%–27.49% Variable APR. The balance transfer fee is 3% of each transfer (minimum $5) completed within the first 4 months of account opening; after that, the fee is 5% of each transfer (minimum $5). The annual fee is $0. The rewards rate is 2% cashback. The intro offer is $200. Special features include 2% cash back on every purchase.
+
+## Citi Simplicity Card
+
+The Citi Simplicity Card offers 0% introductory rate protection on balance transfers for 18 months and 0% introductory rate protection on purchases for 18 months. The regular APR is 17.49%–28.24% Variable APR. The balance transfer fee is a 3% one-time processing fee per transfer (minimum $5) completed within the first 4 months of account opening; after that, the fee is 5% of each transfer (minimum $5). The annual fee is $0. The card has no rewards program. It has no intro offer. Special features include a late-payment forgiveness policy.
+
+## Citi Diamond Preferred Card
+
+The Citi Diamond Preferred Card offers 0% intro APR on balance transfers for 21 months and 0% intro APR on purchases for 12 months. The regular APR is 16.49%–27.24% Variable APR. The balance transfer fee is 3% of each transfer (minimum $5) completed within the first 4 months of account opening; after that, the fee is 5% of each transfer (minimum $5). The annual fee is $0. The card has no rewards program. It has no intro offer. Special features include buy now and pay later with Citi Flex Pay.
+
+## Discover it Cash Back - 18 Month Intro Balance Transfer Offer
+
+The Discover it Cash Back - 18 Month Intro Balance Transfer Offer offers 0% intro APR on balance transfers for 18 months and 0% intro APR on purchases for 6 months. The regular APR is 17.49%–26.49% Variable APR. The balance transfer fee is 3% introductory; future transfers up to 5% (see terms). The annual fee is $0. The rewards rate is 1%–5% cashback. The intro offer is Cashback Match. Special features include Cashback Match.
+
+## Discover it Chrome
+
+The Discover it Chrome offers 0% intro APR on balance transfers for 18 months and 0% intro APR on purchases for 6 months. The regular APR is 17.49%–26.49% Variable APR. The balance transfer fee is 3% introductory; future transfers up to 5% (see terms). The annual fee is $0. The rewards rate is 1%–2% cashback. The intro offer is Cashback Match. Special features include Cashback Match.
+
+## Navy Federal Credit Union Platinum Credit Card
+
+The Navy Federal Credit Union Platinum Credit Card offers 0.00% intro APR on qualifying balance transfers for 12 months. The purchase intro APR is N/A. The regular APR is 10.49%–18.00%, Variable APR. The balance transfer fee is $0 (no balance transfer fee). The annual fee is $0. The card has no rewards program. It has no intro offer. Special features include no balance transfer fees.
+
+## U.S. Bank Shield Visa Card
+
+The U.S. Bank Shield Visa Card offers 0% intro APR on balance transfers for 21 billing cycles and 0% intro APR on purchases for 21 billing cycles. The regular APR is 16.99%–27.99% Variable APR. The balance transfer fee is 5% (minimum $5). The annual fee is $0. The rewards rate is 4% cashback. It has no intro offer. Special features include 4% cash back on prepaid air, hotel, and car reservations.
+
+## Wells Fargo Reflect Card
+
+The Wells Fargo Reflect Card offers 0% intro APR for 21 months from account opening on qualifying balance transfers and 0% intro APR for 21 months from account opening on purchases. The regular APR is 17.49%, 23.99%, or 28.24% Variable APR. The balance transfer fee is 5%, min: $5. The annual fee is $0. The card has no rewards program. It has no intro offer. Special features include up to $600 of cell phone protection.

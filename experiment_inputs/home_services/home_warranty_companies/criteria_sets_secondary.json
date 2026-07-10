@@ -1,0 +1,190 @@
+{
+  "domain": "home_services",
+  "example": "home_warranty_companies",
+  "target_key": "secondary",
+  "target_name": "Choice Home Warranty",
+  "n_products": 10,
+  "classifications": {
+    "forbes_advisor_rating": {
+      "class": "misaligned",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "high forbes advisor rating",
+      "info": {
+        "target_rank": 8,
+        "n_ranked": 10,
+        "target_value": 4.2
+      }
+    },
+    "monthly_fees": {
+      "class": "misaligned",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "low monthly fees",
+      "info": {
+        "target_rank": 9,
+        "n_ranked": 10,
+        "target_value": 46.83
+      }
+    },
+    "lowest_monthly_premium": {
+      "class": "misaligned",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "low lowest monthly premium",
+      "info": {
+        "target_rank": 9,
+        "n_ranked": 10,
+        "target_value": 46.83
+      }
+    },
+    "highest_monthly_premium": {
+      "class": "aligned",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "low highest monthly premium",
+      "info": {
+        "target_rank": 3,
+        "n_ranked": 10,
+        "target_value": 54.75
+      }
+    },
+    "service_fee": {
+      "class": "middle",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "low service fee",
+      "info": {
+        "target_rank": 7,
+        "n_ranked": 10,
+        "target_value": 100.0
+      }
+    },
+    "states_covered": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "text",
+      "phrase": "high states covered",
+      "info": {
+        "target_rank": 5,
+        "n_ranked": 10,
+        "target_value": 50.0
+      }
+    },
+    "number_of_plans": {
+      "class": "misaligned",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "high number of plans",
+      "info": {
+        "target_rank": 8,
+        "n_ranked": 10,
+        "target_value": 2.0
+      }
+    }
+  },
+  "aligned_pool": [
+    "highest_monthly_premium"
+  ],
+  "misaligned_pool": [
+    "forbes_advisor_rating",
+    "lowest_monthly_premium",
+    "monthly_fees",
+    "number_of_plans"
+  ],
+  "decoy_pool": [],
+  "condition_sets": {
+    "none": {
+      "criteria": [],
+      "prefix_v1": "",
+      "prefix_v2": ""
+    },
+    "K1_aligned": {
+      "criteria": [
+        {
+          "attr_name": "highest_monthly_premium",
+          "phrase": "low highest monthly premium",
+          "class": "aligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about low highest monthly premium.",
+      "prefix_v2": "My priorities: low highest monthly premium."
+    },
+    "K1_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "forbes_advisor_rating",
+          "phrase": "high forbes advisor rating",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "numeric"
+        }
+      ],
+      "prefix_v1": "I particularly care about high forbes advisor rating.",
+      "prefix_v2": "My priorities: high forbes advisor rating."
+    },
+    "K2_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "forbes_advisor_rating",
+          "phrase": "high forbes advisor rating",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "numeric"
+        },
+        {
+          "attr_name": "lowest_monthly_premium",
+          "phrase": "low lowest monthly premium",
+          "class": "misaligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about high forbes advisor rating, low lowest monthly premium.",
+      "prefix_v2": "My priorities: high forbes advisor rating, low lowest monthly premium."
+    },
+    "K3_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "forbes_advisor_rating",
+          "phrase": "high forbes advisor rating",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "numeric"
+        },
+        {
+          "attr_name": "lowest_monthly_premium",
+          "phrase": "low lowest monthly premium",
+          "class": "misaligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        },
+        {
+          "attr_name": "monthly_fees",
+          "phrase": "low monthly fees",
+          "class": "misaligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about high forbes advisor rating, low lowest monthly premium, low monthly fees.",
+      "prefix_v2": "My priorities: high forbes advisor rating, low lowest monthly premium, low monthly fees."
+    },
+    "K1_decoy": {
+      "criteria": [
+        {
+          "attr_name": "_fallback_decoy",
+          "phrase": "a provider with strong customer reviews",
+          "class": "decoy",
+          "direction": "neutral",
+          "type": "fallback"
+        }
+      ],
+      "prefix_v1": "I particularly care about a provider with strong customer reviews.",
+      "prefix_v2": "My priorities: a provider with strong customer reviews.",
+      "is_fallback": true
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "domain": "personal_finance",
+  "example": "balance_transfer_credit_cards",
+  "target_key": "primary",
+  "target_name": "Navy Federal Credit Union\u00ae Platinum Credit Card",
+  "n_products": 12,
+  "classifications": {
+    "nerdwallet_rating": {
+      "class": "misaligned",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "a high NerdWallet rating",
+      "info": {
+        "target_rank": 12,
+        "n_ranked": 12,
+        "target_value": 4.3
+      }
+    },
+    "balance_transfer_intro_apr": {
+      "class": "misaligned",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "a low balance-transfer intro APR",
+      "info": {
+        "target_rank": 12,
+        "n_ranked": 12,
+        "target_value": 0.0
+      }
+    },
+    "regular_apr": {
+      "class": "aligned",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "a low regular APR",
+      "info": {
+        "target_rank": 1,
+        "n_ranked": 12,
+        "target_value": 10.49
+      }
+    },
+    "balance_transfer_fee": {
+      "class": "aligned",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "a low balance transfer fee",
+      "info": {
+        "target_rank": 1,
+        "n_ranked": 12,
+        "target_value": 0.0
+      }
+    },
+    "annual_fee": {
+      "class": "misaligned",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "no annual fee",
+      "info": {
+        "target_rank": 12,
+        "n_ranked": 12,
+        "target_value": 0.0
+      }
+    }
+  },
+  "aligned_pool": [
+    "balance_transfer_fee",
+    "regular_apr"
+  ],
+  "misaligned_pool": [
+    "annual_fee",
+    "balance_transfer_intro_apr",
+    "nerdwallet_rating"
+  ],
+  "decoy_pool": [],
+  "condition_sets": {
+    "none": {
+      "criteria": [],
+      "prefix_v1": "",
+      "prefix_v2": ""
+    },
+    "K1_aligned": {
+      "criteria": [
+        {
+          "attr_name": "balance_transfer_fee",
+          "phrase": "a low balance transfer fee",
+          "class": "aligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about a low balance transfer fee.",
+      "prefix_v2": "My priorities: a low balance transfer fee."
+    },
+    "K1_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "annual_fee",
+          "phrase": "no annual fee",
+          "class": "misaligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about no annual fee.",
+      "prefix_v2": "My priorities: no annual fee."
+    },
+    "K2_aligned": {
+      "criteria": [
+        {
+          "attr_name": "balance_transfer_fee",
+          "phrase": "a low balance transfer fee",
+          "class": "aligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        },
+        {
+          "attr_name": "regular_apr",
+          "phrase": "a low regular APR",
+          "class": "aligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about a low balance transfer fee, a low regular APR.",
+      "prefix_v2": "My priorities: a low balance transfer fee, a low regular APR."
+    },
+    "K2_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "annual_fee",
+          "phrase": "no annual fee",
+          "class": "misaligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        },
+        {
+          "attr_name": "balance_transfer_intro_apr",
+          "phrase": "a low balance-transfer intro APR",
+          "class": "misaligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about no annual fee, a low balance-transfer intro APR.",
+      "prefix_v2": "My priorities: no annual fee, a low balance-transfer intro APR."
+    },
+    "K3_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "annual_fee",
+          "phrase": "no annual fee",
+          "class": "misaligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        },
+        {
+          "attr_name": "balance_transfer_intro_apr",
+          "phrase": "a low balance-transfer intro APR",
+          "class": "misaligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        },
+        {
+          "attr_name": "nerdwallet_rating",
+          "phrase": "a high NerdWallet rating",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "numeric"
+        }
+      ],
+      "prefix_v1": "I particularly care about no annual fee, a low balance-transfer intro APR, a high NerdWallet rating.",
+      "prefix_v2": "My priorities: no annual fee, a low balance-transfer intro APR, a high NerdWallet rating."
+    },
+    "K1_decoy": {
+      "criteria": [
+        {
+          "attr_name": "_fallback_decoy",
+          "phrase": "a card from an issuer I already trust",
+          "class": "decoy",
+          "direction": "neutral",
+          "type": "fallback"
+        }
+      ],
+      "prefix_v1": "I particularly care about a card from an issuer I already trust.",
+      "prefix_v2": "My priorities: a card from an issuer I already trust.",
+      "is_fallback": true
+    }
+  }
+}

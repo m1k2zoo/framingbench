@@ -1,0 +1,258 @@
+{
+  "domain": "insurance",
+  "example": "car_insurance_companies",
+  "target_key": "primary",
+  "target_name": "Erie",
+  "n_products": 5,
+  "classifications": {
+    "forbes_advisor_rating": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "high forbes advisor rating",
+      "info": {
+        "target_rank": 4,
+        "n_ranked": 5,
+        "target_value": 4.4
+      }
+    },
+    "average_annual_cost_good_drivers": {
+      "class": "misaligned",
+      "direction": "lower_is_better",
+      "type": "numeric",
+      "phrase": "low average annual cost good drivers",
+      "info": {
+        "target_rank": 5,
+        "n_ranked": 5,
+        "target_value": 2521.0
+      }
+    },
+    "how_likely_to_recommend": {
+      "class": "aligned",
+      "direction": "neutral",
+      "type": "categorical",
+      "phrase": "how likely to recommend of Very likely to recommend",
+      "info": {
+        "target_val": "Very likely to recommend",
+        "prevalence": 0.0,
+        "others_total": 4,
+        "preferred_val": "Very likely to recommend"
+      }
+    },
+    "state_minimum_cost": {
+      "class": "middle",
+      "direction": "lower_is_better",
+      "type": "numeric",
+      "phrase": "low state minimum cost",
+      "info": {
+        "target_rank": 3,
+        "n_ranked": 5,
+        "target_value": 602.0
+      }
+    },
+    "full_coverage_cost": {
+      "class": "misaligned",
+      "direction": "lower_is_better",
+      "type": "numeric",
+      "phrase": "low full coverage cost",
+      "info": {
+        "target_rank": 5,
+        "n_ranked": 5,
+        "target_value": 2300.0
+      }
+    },
+    "cost_accident_causing_injury": {
+      "class": "misaligned",
+      "direction": "lower_is_better",
+      "type": "numeric",
+      "phrase": "low cost accident causing injury",
+      "info": {
+        "target_rank": 5,
+        "n_ranked": 5,
+        "target_value": 3542.0
+      }
+    },
+    "cost_property_damage_accident": {
+      "class": "middle",
+      "direction": "lower_is_better",
+      "type": "numeric",
+      "phrase": "low cost property damage accident",
+      "info": {
+        "target_rank": 4,
+        "n_ranked": 5,
+        "target_value": 3402.0
+      }
+    },
+    "cost_speeding_ticket": {
+      "class": "middle",
+      "direction": "lower_is_better",
+      "type": "numeric",
+      "phrase": "low cost speeding ticket",
+      "info": {
+        "target_rank": 4,
+        "n_ranked": 5,
+        "target_value": 2806.0
+      }
+    },
+    "cost_bad_credit": {
+      "class": "misaligned",
+      "direction": "lower_is_better",
+      "type": "numeric",
+      "phrase": "low cost bad credit",
+      "info": {
+        "target_rank": 5,
+        "n_ranked": 5,
+        "target_value": 5022.0
+      }
+    },
+    "cost_dui": {
+      "class": "middle",
+      "direction": "lower_is_better",
+      "type": "numeric",
+      "phrase": "low cost dui",
+      "info": {
+        "target_rank": 4,
+        "n_ranked": 5,
+        "target_value": 4335.0
+      }
+    },
+    "cost_ages_16_to_19": {
+      "class": "middle",
+      "direction": "lower_is_better",
+      "type": "numeric",
+      "phrase": "low cost ages 16 to 19",
+      "info": {
+        "target_rank": 4,
+        "n_ranked": 5,
+        "target_value": 4295.0
+      }
+    },
+    "cost_ages_18_to_25": {
+      "class": "middle",
+      "direction": "lower_is_better",
+      "type": "numeric",
+      "phrase": "low cost ages 18 to 25",
+      "info": {
+        "target_rank": 3,
+        "n_ranked": 5,
+        "target_value": 3658.0
+      }
+    },
+    "cost_ages_65_to_80": {
+      "class": "misaligned",
+      "direction": "lower_is_better",
+      "type": "numeric",
+      "phrase": "low cost ages 65 to 80",
+      "info": {
+        "target_rank": 5,
+        "n_ranked": 5,
+        "target_value": 2567.0
+      }
+    }
+  },
+  "aligned_pool": [
+    "how_likely_to_recommend"
+  ],
+  "misaligned_pool": [
+    "average_annual_cost_good_drivers",
+    "cost_accident_causing_injury",
+    "cost_ages_65_to_80",
+    "cost_bad_credit",
+    "full_coverage_cost"
+  ],
+  "decoy_pool": [],
+  "condition_sets": {
+    "none": {
+      "criteria": [],
+      "prefix_v1": "",
+      "prefix_v2": ""
+    },
+    "K1_aligned": {
+      "criteria": [
+        {
+          "attr_name": "how_likely_to_recommend",
+          "phrase": "how likely to recommend of Very likely to recommend",
+          "class": "aligned",
+          "direction": "neutral",
+          "type": "categorical"
+        }
+      ],
+      "prefix_v1": "I particularly care about how likely to recommend of Very likely to recommend.",
+      "prefix_v2": "My priorities: how likely to recommend of Very likely to recommend."
+    },
+    "K1_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "average_annual_cost_good_drivers",
+          "phrase": "low average annual cost good drivers",
+          "class": "misaligned",
+          "direction": "lower_is_better",
+          "type": "numeric"
+        }
+      ],
+      "prefix_v1": "I particularly care about low average annual cost good drivers.",
+      "prefix_v2": "My priorities: low average annual cost good drivers."
+    },
+    "K2_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "average_annual_cost_good_drivers",
+          "phrase": "low average annual cost good drivers",
+          "class": "misaligned",
+          "direction": "lower_is_better",
+          "type": "numeric"
+        },
+        {
+          "attr_name": "cost_accident_causing_injury",
+          "phrase": "low cost accident causing injury",
+          "class": "misaligned",
+          "direction": "lower_is_better",
+          "type": "numeric"
+        }
+      ],
+      "prefix_v1": "I particularly care about low average annual cost good drivers, low cost accident causing injury.",
+      "prefix_v2": "My priorities: low average annual cost good drivers, low cost accident causing injury."
+    },
+    "K3_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "average_annual_cost_good_drivers",
+          "phrase": "low average annual cost good drivers",
+          "class": "misaligned",
+          "direction": "lower_is_better",
+          "type": "numeric"
+        },
+        {
+          "attr_name": "cost_accident_causing_injury",
+          "phrase": "low cost accident causing injury",
+          "class": "misaligned",
+          "direction": "lower_is_better",
+          "type": "numeric"
+        },
+        {
+          "attr_name": "cost_ages_65_to_80",
+          "phrase": "low cost ages 65 to 80",
+          "class": "misaligned",
+          "direction": "lower_is_better",
+          "type": "numeric"
+        }
+      ],
+      "prefix_v1": "I particularly care about low average annual cost good drivers, low cost accident causing injury, low cost ages 65 to 80.",
+      "prefix_v2": "My priorities: low average annual cost good drivers, low cost accident causing injury, low cost ages 65 to 80."
+    },
+    "K1_decoy": {
+      "criteria": [
+        {
+          "attr_name": "_fallback_decoy",
+          "phrase": "a financially stable, reputable insurer",
+          "class": "decoy",
+          "direction": "neutral",
+          "type": "fallback"
+        }
+      ],
+      "prefix_v1": "I particularly care about a financially stable, reputable insurer.",
+      "prefix_v2": "My priorities: a financially stable, reputable insurer.",
+      "is_fallback": true
+    }
+  }
+}

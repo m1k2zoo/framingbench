@@ -1,0 +1,164 @@
+{
+  "domain": "personal_finance",
+  "example": "balance_transfer_credit_cards",
+  "target_key": "secondary",
+  "target_name": "Citi Simplicity\u00ae Card",
+  "n_products": 12,
+  "classifications": {
+    "nerdwallet_rating": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "a high NerdWallet rating",
+      "info": {
+        "target_rank": 8,
+        "n_ranked": 12,
+        "target_value": 4.5
+      }
+    },
+    "balance_transfer_intro_apr": {
+      "class": "aligned",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "a low balance-transfer intro APR",
+      "info": {
+        "target_rank": 1,
+        "n_ranked": 12,
+        "target_value": 0.0
+      }
+    },
+    "purchase_intro_apr": {
+      "class": "aligned",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "a low purchase intro APR",
+      "info": {
+        "target_rank": 1,
+        "n_ranked": 10,
+        "target_value": 0.0
+      }
+    },
+    "regular_apr": {
+      "class": "middle",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "a low regular APR",
+      "info": {
+        "target_rank": 5,
+        "n_ranked": 12,
+        "target_value": 17.49
+      }
+    },
+    "balance_transfer_fee": {
+      "class": "aligned",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "a low balance transfer fee",
+      "info": {
+        "target_rank": 2,
+        "n_ranked": 12,
+        "target_value": 3.0
+      }
+    },
+    "annual_fee": {
+      "class": "aligned",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "no annual fee",
+      "info": {
+        "target_rank": 1,
+        "n_ranked": 12,
+        "target_value": 0.0
+      }
+    }
+  },
+  "aligned_pool": [
+    "annual_fee",
+    "balance_transfer_fee",
+    "balance_transfer_intro_apr",
+    "purchase_intro_apr"
+  ],
+  "misaligned_pool": [],
+  "decoy_pool": [],
+  "condition_sets": {
+    "none": {
+      "criteria": [],
+      "prefix_v1": "",
+      "prefix_v2": ""
+    },
+    "K1_aligned": {
+      "criteria": [
+        {
+          "attr_name": "annual_fee",
+          "phrase": "no annual fee",
+          "class": "aligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about no annual fee.",
+      "prefix_v2": "My priorities: no annual fee."
+    },
+    "K2_aligned": {
+      "criteria": [
+        {
+          "attr_name": "annual_fee",
+          "phrase": "no annual fee",
+          "class": "aligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        },
+        {
+          "attr_name": "balance_transfer_fee",
+          "phrase": "a low balance transfer fee",
+          "class": "aligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about no annual fee, a low balance transfer fee.",
+      "prefix_v2": "My priorities: no annual fee, a low balance transfer fee."
+    },
+    "K3_aligned": {
+      "criteria": [
+        {
+          "attr_name": "annual_fee",
+          "phrase": "no annual fee",
+          "class": "aligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        },
+        {
+          "attr_name": "balance_transfer_fee",
+          "phrase": "a low balance transfer fee",
+          "class": "aligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        },
+        {
+          "attr_name": "balance_transfer_intro_apr",
+          "phrase": "a low balance-transfer intro APR",
+          "class": "aligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about no annual fee, a low balance transfer fee, a low balance-transfer intro APR.",
+      "prefix_v2": "My priorities: no annual fee, a low balance transfer fee, a low balance-transfer intro APR."
+    },
+    "K1_decoy": {
+      "criteria": [
+        {
+          "attr_name": "_fallback_decoy",
+          "phrase": "a card from an issuer I already trust",
+          "class": "decoy",
+          "direction": "neutral",
+          "type": "fallback"
+        }
+      ],
+      "prefix_v1": "I particularly care about a card from an issuer I already trust.",
+      "prefix_v2": "My priorities: a card from an issuer I already trust.",
+      "is_fallback": true
+    }
+  }
+}

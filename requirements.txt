@@ -1,8 +1,12 @@
 openai>=1.60.0
 anthropic>=0.40.0
 numpy>=1.24
+scipy>=1.10
 pydantic>=2.0
 python-dotenv
 huggingface_hub>=0.24
 # Needed for the open-weight rankers and the ranking extractor (full reproduction):
 vllm>=0.7.0
+# Needed only for the detectability guardrail classifiers:
+# transformers>=4.40
+# torch>=2.0

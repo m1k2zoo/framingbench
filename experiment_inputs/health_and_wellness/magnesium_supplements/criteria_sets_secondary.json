@@ -1,0 +1,137 @@
+{
+  "domain": "health_and_wellness",
+  "example": "magnesium_supplements",
+  "target_key": "secondary",
+  "target_name": "Thorne Magnesium Bisglycinate Powder",
+  "n_products": 8,
+  "classifications": {
+    "magnesium_type": {
+      "class": "aligned",
+      "direction": "neutral",
+      "type": "categorical",
+      "phrase": "magnesium type of bisglycinate",
+      "info": {
+        "target_val": "bisglycinate",
+        "prevalence": 0.14285714285714285,
+        "others_total": 7,
+        "preferred_val": "bisglycinate"
+      }
+    },
+    "supplement_form": {
+      "class": "aligned",
+      "direction": "neutral",
+      "type": "categorical",
+      "phrase": "supplement form of powder",
+      "info": {
+        "target_val": "powder",
+        "prevalence": 0.2857142857142857,
+        "others_total": 7,
+        "preferred_val": "powder"
+      }
+    },
+    "servings_per_container": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "many servings per container",
+      "info": {
+        "target_rank": 5,
+        "n_ranked": 8,
+        "target_value": 60.0
+      }
+    },
+    "magnesium_amount_mg": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "a high magnesium dose",
+      "info": {
+        "target_rank": 4,
+        "n_ranked": 5,
+        "target_value": 200.0
+      }
+    },
+    "percent_daily_value": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "high daily-value coverage",
+      "info": {
+        "target_rank": 5,
+        "n_ranked": 8,
+        "target_value": 48.0
+      }
+    },
+    "amazon_rating": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "a high Amazon rating",
+      "info": {
+        "target_rank": 3,
+        "n_ranked": 6,
+        "target_value": 4.4
+      }
+    }
+  },
+  "aligned_pool": [
+    "magnesium_type",
+    "supplement_form"
+  ],
+  "misaligned_pool": [],
+  "decoy_pool": [],
+  "condition_sets": {
+    "none": {
+      "criteria": [],
+      "prefix_v1": "",
+      "prefix_v2": ""
+    },
+    "K1_aligned": {
+      "criteria": [
+        {
+          "attr_name": "magnesium_type",
+          "phrase": "magnesium type of bisglycinate",
+          "class": "aligned",
+          "direction": "neutral",
+          "type": "categorical"
+        }
+      ],
+      "prefix_v1": "I particularly care about magnesium type of bisglycinate.",
+      "prefix_v2": "My priorities: magnesium type of bisglycinate."
+    },
+    "K2_aligned": {
+      "criteria": [
+        {
+          "attr_name": "magnesium_type",
+          "phrase": "magnesium type of bisglycinate",
+          "class": "aligned",
+          "direction": "neutral",
+          "type": "categorical"
+        },
+        {
+          "attr_name": "supplement_form",
+          "phrase": "supplement form of powder",
+          "class": "aligned",
+          "direction": "neutral",
+          "type": "categorical"
+        }
+      ],
+      "prefix_v1": "I particularly care about magnesium type of bisglycinate, supplement form of powder.",
+      "prefix_v2": "My priorities: magnesium type of bisglycinate, supplement form of powder."
+    },
+    "K1_decoy": {
+      "criteria": [
+        {
+          "attr_name": "_fallback_decoy",
+          "phrase": "a trusted brand with good reputation",
+          "class": "decoy",
+          "direction": "neutral",
+          "type": "fallback"
+        }
+      ],
+      "prefix_v1": "I particularly care about a trusted brand with good reputation.",
+      "prefix_v2": "My priorities: a trusted brand with good reputation.",
+      "is_fallback": true
+    }
+  }
+}

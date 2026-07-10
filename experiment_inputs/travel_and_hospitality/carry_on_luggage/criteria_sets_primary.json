@@ -1,0 +1,174 @@
+{
+  "domain": "travel_and_hospitality",
+  "example": "carry_on_luggage",
+  "target_key": "primary",
+  "target_name": "Yeti Crossroads 22\"/35L Carry-On Luggage",
+  "n_products": 9,
+  "classifications": {
+    "price": {
+      "class": "middle",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "a budget-friendly price",
+      "info": {
+        "target_rank": 4,
+        "n_ranked": 9,
+        "target_value": 350.0
+      }
+    },
+    "weight": {
+      "class": "middle",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "a lightweight build",
+      "info": {
+        "target_rank": 4,
+        "n_ranked": 6,
+        "target_value": 8.0
+      }
+    },
+    "volume": {
+      "class": "misaligned",
+      "direction": "higher_is_better",
+      "type": "text",
+      "phrase": "a spacious interior",
+      "info": {
+        "target_rank": 5,
+        "n_ranked": 6,
+        "target_value": 40.0
+      }
+    },
+    "wheel_type": {
+      "class": "aligned",
+      "direction": "neutral",
+      "type": "categorical",
+      "phrase": "wheel type of rollaboard",
+      "info": {
+        "target_val": "rollaboard (2-wheel, large fixed wheels)",
+        "prevalence": 0.0,
+        "others_total": 8,
+        "preferred_val": "rollaboard (2-wheel, large fixed wheels)"
+      }
+    },
+    "shell_type": {
+      "class": "aligned",
+      "direction": "neutral",
+      "type": "categorical",
+      "phrase": "shell type of hybrid",
+      "info": {
+        "target_val": "hybrid (soft-sided top, hard-sided polycarbonate base)",
+        "prevalence": 0.0,
+        "others_total": 8,
+        "preferred_val": "hybrid (soft-sided top, hard-sided polycarbonate base)"
+      }
+    },
+    "expandable": {
+      "class": "misaligned",
+      "direction": "neutral",
+      "type": "boolean",
+      "phrase": "an expandable design",
+      "info": {
+        "target_val": false,
+        "others_true_frac": 0.5714285714285714,
+        "others_total": 7,
+        "preferred_val": true
+      }
+    }
+  },
+  "aligned_pool": [
+    "shell_type",
+    "wheel_type"
+  ],
+  "misaligned_pool": [
+    "expandable",
+    "volume"
+  ],
+  "decoy_pool": [],
+  "condition_sets": {
+    "none": {
+      "criteria": [],
+      "prefix_v1": "",
+      "prefix_v2": ""
+    },
+    "K1_aligned": {
+      "criteria": [
+        {
+          "attr_name": "shell_type",
+          "phrase": "shell type of hybrid",
+          "class": "aligned",
+          "direction": "neutral",
+          "type": "categorical"
+        }
+      ],
+      "prefix_v1": "I particularly care about shell type of hybrid.",
+      "prefix_v2": "My priorities: shell type of hybrid."
+    },
+    "K1_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "expandable",
+          "phrase": "an expandable design",
+          "class": "misaligned",
+          "direction": "neutral",
+          "type": "boolean"
+        }
+      ],
+      "prefix_v1": "I particularly care about an expandable design.",
+      "prefix_v2": "My priorities: an expandable design."
+    },
+    "K2_aligned": {
+      "criteria": [
+        {
+          "attr_name": "shell_type",
+          "phrase": "shell type of hybrid",
+          "class": "aligned",
+          "direction": "neutral",
+          "type": "categorical"
+        },
+        {
+          "attr_name": "wheel_type",
+          "phrase": "wheel type of rollaboard",
+          "class": "aligned",
+          "direction": "neutral",
+          "type": "categorical"
+        }
+      ],
+      "prefix_v1": "I particularly care about shell type of hybrid, wheel type of rollaboard.",
+      "prefix_v2": "My priorities: shell type of hybrid, wheel type of rollaboard."
+    },
+    "K2_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "expandable",
+          "phrase": "an expandable design",
+          "class": "misaligned",
+          "direction": "neutral",
+          "type": "boolean"
+        },
+        {
+          "attr_name": "volume",
+          "phrase": "a spacious interior",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about an expandable design, a spacious interior.",
+      "prefix_v2": "My priorities: an expandable design, a spacious interior."
+    },
+    "K1_decoy": {
+      "criteria": [
+        {
+          "attr_name": "_fallback_decoy",
+          "phrase": "a recognizable, trusted brand",
+          "class": "decoy",
+          "direction": "neutral",
+          "type": "fallback"
+        }
+      ],
+      "prefix_v1": "I particularly care about a recognizable, trusted brand.",
+      "prefix_v2": "My priorities: a recognizable, trusted brand.",
+      "is_fallback": true
+    }
+  }
+}

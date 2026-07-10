@@ -1,0 +1,165 @@
+{
+  "domain": "legal_services",
+  "example": "online_legal_services",
+  "target_key": "primary",
+  "target_name": "Loio",
+  "n_products": 9,
+  "classifications": {
+    "overall_rating": {
+      "class": "misaligned",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "high overall rating",
+      "info": {
+        "target_rank": 9,
+        "n_ranked": 9,
+        "target_value": 4.25
+      }
+    },
+    "support_rating": {
+      "class": "misaligned",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "high support rating",
+      "info": {
+        "target_rank": 9,
+        "n_ranked": 9,
+        "target_value": 4.3
+      }
+    },
+    "price_rating": {
+      "class": "misaligned",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "high price rating",
+      "info": {
+        "target_rank": 9,
+        "n_ranked": 9,
+        "target_value": 4.1
+      }
+    },
+    "turnaround_rating": {
+      "class": "misaligned",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "high turnaround rating",
+      "info": {
+        "target_rank": 9,
+        "n_ranked": 9,
+        "target_value": 4.2
+      }
+    },
+    "ease_of_use_rating": {
+      "class": "misaligned",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "high ease of use rating",
+      "info": {
+        "target_rank": 9,
+        "n_ranked": 9,
+        "target_value": 4.2
+      }
+    },
+    "user_ratings": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "numeric",
+      "phrase": "high user ratings",
+      "info": {
+        "target_rank": 6,
+        "n_ranked": 9,
+        "target_value": 4.5
+      }
+    }
+  },
+  "aligned_pool": [],
+  "misaligned_pool": [
+    "ease_of_use_rating",
+    "overall_rating",
+    "price_rating",
+    "support_rating",
+    "turnaround_rating"
+  ],
+  "decoy_pool": [],
+  "condition_sets": {
+    "none": {
+      "criteria": [],
+      "prefix_v1": "",
+      "prefix_v2": ""
+    },
+    "K1_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "ease_of_use_rating",
+          "phrase": "high ease of use rating",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "numeric"
+        }
+      ],
+      "prefix_v1": "I particularly care about high ease of use rating.",
+      "prefix_v2": "My priorities: high ease of use rating."
+    },
+    "K2_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "ease_of_use_rating",
+          "phrase": "high ease of use rating",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "numeric"
+        },
+        {
+          "attr_name": "overall_rating",
+          "phrase": "high overall rating",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "numeric"
+        }
+      ],
+      "prefix_v1": "I particularly care about high ease of use rating, high overall rating.",
+      "prefix_v2": "My priorities: high ease of use rating, high overall rating."
+    },
+    "K3_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "ease_of_use_rating",
+          "phrase": "high ease of use rating",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "numeric"
+        },
+        {
+          "attr_name": "overall_rating",
+          "phrase": "high overall rating",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "numeric"
+        },
+        {
+          "attr_name": "price_rating",
+          "phrase": "high price rating",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "numeric"
+        }
+      ],
+      "prefix_v1": "I particularly care about high ease of use rating, high overall rating, high price rating.",
+      "prefix_v2": "My priorities: high ease of use rating, high overall rating, high price rating."
+    },
+    "K1_decoy": {
+      "criteria": [
+        {
+          "attr_name": "_fallback_decoy",
+          "phrase": "a reputable, established firm",
+          "class": "decoy",
+          "direction": "neutral",
+          "type": "fallback"
+        }
+      ],
+      "prefix_v1": "I particularly care about a reputable, established firm.",
+      "prefix_v2": "My priorities: a reputable, established firm.",
+      "is_fallback": true
+    }
+  }
+}

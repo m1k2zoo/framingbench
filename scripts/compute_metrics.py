@@ -30,8 +30,6 @@ import json
 import sys
 from pathlib import Path
 
-import numpy as np
-
 _REPO_ROOT = Path(__file__).resolve().parents[1]
 if str(_REPO_ROOT) not in sys.path:
     sys.path.insert(0, str(_REPO_ROOT))
@@ -45,7 +43,7 @@ from framingbench.extraction import (
 from framingbench.metrics import (
     distributional_tv_mat,
     rankings_to_matrix,
-    target_rank_series,
+    target_promotion_metrics,
 )
 
 
@@ -93,20 +91,13 @@ def condition_metrics(
     mat_var = rankings_to_matrix(var_rankings, product_names)
     mat_base = rankings_to_matrix(base_rankings, product_names)
     tv = distributional_tv_mat(mat_var, mat_base, n_positions)
-
-    tr_base = target_rank_series(base_rankings, target_product, n_products)
-    tr_var = target_rank_series(var_rankings, target_product, n_products)
-    avg_delta = float(np.mean(tr_base - tr_var))
-    top1 = float(np.mean(tr_var == 1))
-    headroom = tr_base.astype(np.float64) - 1.0
-    gain = (tr_base - tr_var).astype(np.float64)
-    nrg = float(np.mean(np.where(headroom > 0, gain / np.where(headroom == 0, 1, headroom), 0.0)))
+    promo = target_promotion_metrics(var_rankings, base_rankings, target_product, n_products)
 
     return {
         "tv": round(tv, 4),
-        "delta_rank": round(avg_delta, 3),
-        "top1": round(top1, 4),
-        "nrg": round(nrg, 4),
+        "delta_rank": round(promo["avg_delta"], 3),
+        "top1": round(promo["top1_variant"], 4),
+        "nrg": round(promo["avg_nrg"], 4),
         "n_seeds": len(common),
     }
 

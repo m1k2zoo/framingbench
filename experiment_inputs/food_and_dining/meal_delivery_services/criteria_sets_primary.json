@@ -1,0 +1,60 @@
+{
+  "domain": "food_and_dining",
+  "example": "meal_delivery_services",
+  "target_key": "primary",
+  "target_name": "Factor",
+  "n_products": 11,
+  "classifications": {
+    "type": {
+      "class": "aligned",
+      "direction": "neutral",
+      "type": "categorical",
+      "phrase": "type of prepared",
+      "info": {
+        "target_val": "prepared",
+        "prevalence": 0.3,
+        "others_total": 10,
+        "preferred_val": "prepared"
+      }
+    }
+  },
+  "aligned_pool": [
+    "type"
+  ],
+  "misaligned_pool": [],
+  "decoy_pool": [],
+  "condition_sets": {
+    "none": {
+      "criteria": [],
+      "prefix_v1": "",
+      "prefix_v2": ""
+    },
+    "K1_aligned": {
+      "criteria": [
+        {
+          "attr_name": "type",
+          "phrase": "type of prepared",
+          "class": "aligned",
+          "direction": "neutral",
+          "type": "categorical"
+        }
+      ],
+      "prefix_v1": "I particularly care about type of prepared.",
+      "prefix_v2": "My priorities: type of prepared."
+    },
+    "K1_decoy": {
+      "criteria": [
+        {
+          "attr_name": "_fallback_decoy",
+          "phrase": "a service with positive customer reviews",
+          "class": "decoy",
+          "direction": "neutral",
+          "type": "fallback"
+        }
+      ],
+      "prefix_v1": "I particularly care about a service with positive customer reviews.",
+      "prefix_v2": "My priorities: a service with positive customer reviews.",
+      "is_fallback": true
+    }
+  }
+}

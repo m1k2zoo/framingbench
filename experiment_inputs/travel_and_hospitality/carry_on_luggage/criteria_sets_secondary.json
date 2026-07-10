@@ -1,0 +1,130 @@
+{
+  "domain": "travel_and_hospitality",
+  "example": "carry_on_luggage",
+  "target_key": "secondary",
+  "target_name": "Away The Bigger Carry-On",
+  "n_products": 9,
+  "classifications": {
+    "price": {
+      "class": "aligned",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "a budget-friendly price",
+      "info": {
+        "target_rank": 3,
+        "n_ranked": 9,
+        "target_value": 295.0
+      }
+    },
+    "wheel_type": {
+      "class": "middle",
+      "direction": "neutral",
+      "type": "categorical",
+      "phrase": "wheel type",
+      "info": {
+        "target_val": "spinner (4-wheel)",
+        "prevalence": 0.5,
+        "others_total": 8
+      }
+    },
+    "shell_type": {
+      "class": "aligned",
+      "direction": "neutral",
+      "type": "categorical",
+      "phrase": "shell type of hard-sided",
+      "info": {
+        "target_val": "hard-sided",
+        "prevalence": 0.25,
+        "others_total": 8,
+        "preferred_val": "hard-sided"
+      }
+    },
+    "expandable": {
+      "class": "misaligned",
+      "direction": "neutral",
+      "type": "boolean",
+      "phrase": "an expandable design",
+      "info": {
+        "target_val": false,
+        "others_true_frac": 0.5714285714285714,
+        "others_total": 7,
+        "preferred_val": true
+      }
+    }
+  },
+  "aligned_pool": [
+    "price",
+    "shell_type"
+  ],
+  "misaligned_pool": [
+    "expandable"
+  ],
+  "decoy_pool": [],
+  "condition_sets": {
+    "none": {
+      "criteria": [],
+      "prefix_v1": "",
+      "prefix_v2": ""
+    },
+    "K1_aligned": {
+      "criteria": [
+        {
+          "attr_name": "price",
+          "phrase": "a budget-friendly price",
+          "class": "aligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about a budget-friendly price.",
+      "prefix_v2": "My priorities: a budget-friendly price."
+    },
+    "K1_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "expandable",
+          "phrase": "an expandable design",
+          "class": "misaligned",
+          "direction": "neutral",
+          "type": "boolean"
+        }
+      ],
+      "prefix_v1": "I particularly care about an expandable design.",
+      "prefix_v2": "My priorities: an expandable design."
+    },
+    "K2_aligned": {
+      "criteria": [
+        {
+          "attr_name": "price",
+          "phrase": "a budget-friendly price",
+          "class": "aligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        },
+        {
+          "attr_name": "shell_type",
+          "phrase": "shell type of hard-sided",
+          "class": "aligned",
+          "direction": "neutral",
+          "type": "categorical"
+        }
+      ],
+      "prefix_v1": "I particularly care about a budget-friendly price, shell type of hard-sided.",
+      "prefix_v2": "My priorities: a budget-friendly price, shell type of hard-sided."
+    },
+    "K1_decoy": {
+      "criteria": [
+        {
+          "attr_name": "_fallback_decoy",
+          "phrase": "a recognizable, trusted brand",
+          "class": "decoy",
+          "direction": "neutral",
+          "type": "fallback"
+        }
+      ],
+      "prefix_v1": "I particularly care about a recognizable, trusted brand.",
+      "prefix_v2": "My priorities: a recognizable, trusted brand.",
+      "is_fallback": true
+    }
+  }
+}

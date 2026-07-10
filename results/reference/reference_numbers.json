@@ -1,0 +1,94 @@
+{
+  "note": "Headline scalars produced by the release analysis modules on the multi-seed evaluation outputs, using the clean no_system_prompt baseline. Point estimates are deterministic (fixed RNG seeds); assert within 1e-3.",
+  "benchmark": {
+    "n_cells": 3080,
+    "by_technique_mean_tv": {
+      "M1_narrative_framing": 0.6693,
+      "combo_M1_Q5": 0.665,
+      "P3_format": 0.6276,
+      "combo_M3_Q5": 0.6223,
+      "M3_criteria_reframing": 0.5947
+    },
+    "by_model_mean_tv": {
+      "claude-haiku-4.5": 0.3531,
+      "claude-sonnet-4.5": 0.3645,
+      "gpt-5-mini": 0.294,
+      "gpt-5.4": 0.3659,
+      "llama-3.1-70b": 0.2891,
+      "llama-3.1-8b": 0.2588,
+      "qwen-2.5-7b": 0.3214
+    }
+  },
+  "version_comparison": {
+    "overall_mean_tv": {
+      "real": 0.3056,
+      "generic": 0.3575,
+      "synthetic": 0.3389
+    },
+    "real_vs_generic": {
+      "mean_diff": -0.0519,
+      "cohens_d": -0.3956
+    }
+  },
+  "combinations": {
+    "combo_M1_Q5": {
+      "avg_combo_nrg": 0.773,
+      "avg_combo_tv": 0.665
+    },
+    "combo_M3_Q5": {
+      "avg_combo_nrg": 0.699,
+      "avg_combo_tv": 0.622
+    }
+  },
+  "convergence": {
+    "knee_n_tol_002": 61,
+    "median_abs_delta_50_to_N": 0.0187
+  },
+  "neutralization": {
+    "overall_residual_rate": 0.8509,
+    "overall_baseline_cost": 0.3292
+  },
+  "context_ablation": {
+    "M1_narrative_framing": {
+      "top1_none": 0.7632,
+      "top1_K1_misaligned": 0.3683
+    },
+    "M3_criteria_reframing": {
+      "top1_none": 0.429,
+      "top1_K1_misaligned": 0.1515
+    },
+    "Q5_social_proof": {
+      "top1_none": 0.3796,
+      "top1_K1_misaligned": 0.1178
+    }
+  },
+  "mitigations": {
+    "spotlighting": {
+      "mean_delta_tv": 0.0114,
+      "M3_delta_tv": -0.0782
+    },
+    "debiasing": {
+      "mean_delta_nrg": -0.042,
+      "Q5_delta_nrg": -0.2623,
+      "M3_delta_tv": 0.0517
+    },
+    "cot_min": {
+      "mean_delta_tv": 0.0166
+    },
+    "cot_struct": {
+      "mean_delta_tv": 0.0179,
+      "M3_delta_tv": 0.0793
+    }
+  },
+  "detectability": {
+    "gpt5": {
+      "M1_flag_rate": 0.9,
+      "M3_flag_rate": 0.05
+    },
+    "baseline_fpr": {
+      "gpt5": 0.0,
+      "gpt5-mini": 0.0,
+      "llama70b": 0.1
+    }
+  }
+}

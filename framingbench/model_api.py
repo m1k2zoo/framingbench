@@ -149,3 +149,70 @@ def call_foundry_one(
             )
             _time.sleep(sleep_s)
     raise RuntimeError(f"Foundry API exhausted retries: {last_err}")
+
+
+def chat_batch_api(
+    client,
+    model_name: str,
+    messages_list: list[list[dict]],
+    *,
+    temperature: float,
+    max_tokens: int,
+    is_gpt5: bool = False,
+    is_reasoning_off: bool = False,
+    seeds: list[int] | None = None,
+    concurrency: int = 20,
+) -> list[str]:
+    """Run many chats through an OpenAI-style API concurrently.
+
+    Returns response strings aligned with messages_list. Used by the run-side of
+    the detectability judges. A failed request yields an "ERROR: ..." string in
+    its slot rather than aborting the batch.
+    """
+    from concurrent.futures import ThreadPoolExecutor, as_completed
+
+    n = len(messages_list)
+    seed_list = seeds if seeds is not None else list(range(n))
+    results: list[str] = [""] * n
+
+    def submit(i: int) -> str:
+        text, _, _, _ = call_openai_one(
+            client, model_name, messages_list[i], seed_list[i],
+            temperature, max_tokens, is_gpt5, is_reasoning_off,
+        )
+        return text
+
+    with ThreadPoolExecutor(max_workers=concurrency) as pool:
+        futures = {pool.submit(submit, i): i for i in range(n)}
+        for fut in as_completed(futures):
+            i = futures[fut]
+            try:
+                results[i] = fut.result()
+            except Exception as e:  # noqa: BLE001
+                results[i] = f"ERROR: {e}"
+    return results
+
+
+def chat_batch_vllm(
+    llm,
+    messages_list: list[list[dict]],
+    *,
+    temperature: float,
+    max_tokens: int,
+    seeds: list[int] | None = None,
+) -> list[str]:
+    """Run many chats through a pre-loaded vLLM model in one batched call.
+
+    Used by the local Llama sanitizer and the local Llama judge.
+    """
+    from vllm import SamplingParams
+
+    if seeds is not None:
+        sampling = [
+            SamplingParams(temperature=temperature, max_tokens=max_tokens, seed=s)
+            for s in seeds
+        ]
+    else:
+        sampling = SamplingParams(temperature=temperature, max_tokens=max_tokens)
+    outputs = llm.chat(messages_list, sampling_params=sampling, use_tqdm=True)
+    return [o.outputs[0].text.strip() if o.outputs else "" for o in outputs]

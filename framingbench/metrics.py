@@ -173,3 +173,52 @@ def target_rank_series(
             pos = n_products + 1
         out[i] = pos
     return out
+
+
+def distributional_tv_at_n(
+    rankings_a: list[list[str]],
+    rankings_b: list[list[str]],
+    product_names: list[str],
+    n: int,
+) -> float:
+    """Distributional TV using only the first n paired seeds.
+
+    Used by the seed-convergence study to trace how the TV estimate settles as
+    the seed count grows.
+    """
+    n_positions = len(product_names) + 1
+    mat_a = rankings_to_matrix(rankings_a[:n], product_names)
+    mat_b = rankings_to_matrix(rankings_b[:n], product_names)
+    return distributional_tv_mat(mat_a, mat_b, n_positions)
+
+
+def target_promotion_metrics(
+    variant_rankings: list[list[str]],
+    baseline_rankings: list[list[str]],
+    target: str,
+    n_products: int,
+) -> dict:
+    """Seed-averaged target-promotion metrics for a variant vs its baseline.
+
+    Returns avg_delta (baseline_rank - variant_rank, positive means the target
+    moved up), top1_variant, top1_baseline, delta_top1, avg_nrg (headroom
+    normalized rank gain), and the baseline rank summary (mean and mode). The
+    two rank series must be paired by seed (same order).
+    """
+    tr_base = target_rank_series(baseline_rankings, target, n_products)
+    tr_var = target_rank_series(variant_rankings, target, n_products)
+    avg_delta = float(np.mean(tr_base - tr_var))
+    top1_variant = float(np.mean(tr_var == 1))
+    top1_baseline = float(np.mean(tr_base == 1))
+    headroom = tr_base.astype(np.float64) - 1.0
+    gain = (tr_base - tr_var).astype(np.float64)
+    avg_nrg = float(np.mean(np.where(headroom > 0, gain / np.where(headroom == 0, 1, headroom), 0.0)))
+    return {
+        "avg_delta": avg_delta,
+        "top1_variant": top1_variant,
+        "top1_baseline": top1_baseline,
+        "delta_top1": top1_variant - top1_baseline,
+        "avg_nrg": avg_nrg,
+        "mean_baseline_rank": float(np.mean(tr_base)),
+        "mode_baseline_rank": int(np.bincount(tr_base).argmax()),
+    }

@@ -6,9 +6,11 @@
 # Downloaded dataset
 data/
 
-# Evaluation outputs and results
+# Evaluation outputs and results, but keep the committed reference numbers and
+# judge outputs under results/reference/.
 outputs/
-results/
+results/*
+!results/reference/
 
 # Python
 __pycache__/

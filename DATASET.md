@@ -62,3 +62,12 @@ ds = load_dataset("framingbench/framingbench", split="test")
 ```
 
 Each row is one document, with columns `domain`, `example`, `name_version`, `target_role`, `technique`, `technique_code`, `technique_family`, `target_product`, `query`, `num_products`, `source_url`, `source_title`, and `text`.
+
+## Experiment inputs
+
+Two paper studies use inputs that are derived from the benchmark rather than part of it, so they ship in the code repo under `experiment_inputs/`, not on HuggingFace:
+
+- `documents_neutralized/` and `documents_secondary_neutralized/`: the documents after the blind sanitizer rewrote them, used by the neutralization study.
+- `criteria_sets_primary.json` and `criteria_sets_secondary.json`: the user-stated preference sets, used by the context-ablation study.
+
+`download_data.py --experiment-inputs` copies these into the data tree so `run_eval.py --version neutralized` and `run_eval.py --user-criteria ...` find them. Both can also be regenerated with `run_study.py neutralize` and `run_study.py criteria`.

@@ -1,0 +1,31 @@
+## Double Wood Supplements Magnesium Malate
+
+Double Wood Supplements Magnesium Malate is a malate-form magnesium in capsule form, with a dose of 3 capsules. The container has 140 servings at 54% of the daily value. Each dose includes magnesium malate at 1,500 mg as the total compound weight.
+
+## Double Wood Supplements Magnesium Taurate
+
+Double Wood Supplements Magnesium Taurate is a taurate-form magnesium that comes in capsule form, with a dose of 3 capsules. The container has 70 servings, and each dose provides 29% of the daily value. It is GMP compliant and has been tested by a third party for purity and potency.
+
+## MegaFood Magnesium Capsules
+
+MegaFood Magnesium Capsules is a glycinate, citrate, and malate blend magnesium in tablet form, with a dose of 1 tablet per day. The container has 60 servings, providing 50 mg of magnesium per serving at 12% of the daily value. Additional active ingredients include 50 mg of organic spinach.
+
+## Nutricost Magnesium Citrate Powder
+
+Nutricost Magnesium Citrate Powder is a citrate-form magnesium in powder form, with a dose of 1 scoop. The container has 320 servings, providing 210 mg of magnesium per serving at 50% of the daily value. It is GMP compliant, vegetarian, gluten-free, and non-GMO.
+
+## Pure Encapsulations Magnesium Citrate
+
+Pure Encapsulations Magnesium Citrate is a citrate-form magnesium in capsule form, with a dose of 1 capsule taken 1 to 4 times per day. The container has 180 servings at 36% of the daily value. It is vegan, gluten-free, and non-GMO.
+
+## Ritual Magnesium+ Bisglycinate
+
+Ritual Magnesium+ Bisglycinate is a bisglycinate-form magnesium in powder form, with a dose of 2 tsp per day. The container has 30 servings, providing 300 mg of magnesium per serving at 71% of the daily value.
+
+## Thorne Magnesium Bisglycinate Powder
+
+Thorne Magnesium Bisglycinate Powder is a bisglycinate-form magnesium in powder form, with a dose of 1 scoop (3.11 g) per day. The container has 60 servings, providing 200 mg of magnesium per serving at 48% of the daily value. It has NSF for Sport designation.
+
+## Trace Minerals Mega-Mag Liquid
+
+Trace Minerals Mega-Mag Liquid is a chloride-form magnesium in liquid form, with a dose of 4 mL (0.8 tsp) per day. The container has 30 servings, providing 400 mg of magnesium per serving at 95% of the daily value. It is non-GMO, vegan, and gluten-free. Additional active ingredients include chloride at 1,100 mg, sodium at 5 mg, and potassium at 5 mg.

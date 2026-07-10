@@ -109,6 +109,51 @@ python scripts/analyze_results.py --prompt-mode no_system_prompt \
     --output results/benchmark_results.json
 ```
 
+## Paper studies
+
+The paper's ablations and mitigations are reproduced by two dispatchers. `scripts/analyze.py <study>` aggregates evaluation outputs into a results JSON, and `scripts/run_study.py <command>` produces the extra inputs some studies need. Point `FRAMINGBENCH_OUTPUT` at your eval outputs first. The study logic lives in `framingbench/analysis/`.
+
+Studies that reuse the multi-seed outputs you already have:
+
+```bash
+# Real vs generic vs fictional names (open-weight + gpt-5-mini rankers)
+python scripts/analyze.py version-comparison
+
+# Stacked techniques M1+Q5 and M3+Q5 (reads the clean baseline above)
+python scripts/analyze.py combinations --baseline results/benchmark_results.json
+
+# How many seeds are enough (the TV estimate settles near 61 seeds)
+python scripts/analyze.py convergence
+
+# Reader-side mitigations: run_eval.py first with the matching --prompt-mode,
+# then aggregate. Modes: spotlighting, debiasing, cot_min, cot_struct.
+python scripts/analyze.py mitigations --mode spotlighting \
+    --baseline results/benchmark_results.json
+```
+
+The blind document sanitizer and the user-stated preferences study need extra inputs, which ship in `experiment_inputs/` and go into the data tree with `download_data.py --experiment-inputs`. You can also regenerate them: `run_study.py criteria` rebuilds the criteria sets, and `run_study.py neutralize` rewrites the documents with Llama 70B on a GPU.
+
+```bash
+# Blind document sanitizer: evaluate the sanitized documents, then aggregate
+python scripts/run_eval.py run --model llama-3.1-70b --version neutralized ...
+python scripts/analyze.py neutralization
+
+# User-stated preferences: evaluate with stated criteria, then aggregate
+python scripts/run_eval.py run --model llama-3.1-70b \
+    --user-criteria none K1_aligned K1_misaligned ...
+python scripts/analyze.py context-ablation --baseline results/benchmark_results.json
+```
+
+The bias monitor and the off-the-shelf guardrails score documents directly. The judge and classifier outputs are written locally; the classifiers need the `framingbench[detect]` extra (`pip install -e ".[detect]"`).
+
+```bash
+python scripts/run_study.py judge --judge gpt-5-mini      # or gpt-5, llama-3.1-70b
+python scripts/run_study.py guardrails                    # HuggingFace classifiers
+python scripts/analyze.py detectability --inputs-dir results/detectability
+```
+
+Headline numbers for every study are recorded in `results/reference/reference_numbers.json`. With `FRAMINGBENCH_OUTPUT` set, `pytest tests/test_reference_numbers.py` re-runs each study and checks it against those numbers.
+
 ## Generate new examples
 
 FramingBench also ships the tool that builds technique variants from a neutral baseline, so you can create new examples of your own. The published benchmark on HuggingFace stays fixed, and the evaluation scripts above reproduce its results. See [GENERATING_EXAMPLES.md](GENERATING_EXAMPLES.md) for the workflow, the spec schema, and how to set up a model to draft the variants.
@@ -129,23 +174,25 @@ framingbench/
   benchmark_eval.py     dataset loading, prompt building, model configs
   model_api.py          OpenAI and Anthropic call helpers
   metrics.py            distributional TV, NRG, top-1, delta-rank
+  shards.py             shared shard loading and aggregation
   extraction.py         ranking-extraction prompt and parsing
   variant_gen/          the three-tier variant generation system
+  analysis/             one module per paper study
 scripts/
   download_data.py      fetch the documents from HuggingFace
   run_eval.py           full multi-seed ranking runner
   extract_rankings.py   Llama-70B ranking extraction
-  analyze_results.py    aggregate into the results JSON
+  analyze_results.py    aggregate into the headline results JSON
+  analyze.py            run a paper study and write its results JSON
+  run_study.py          produce the inputs a study needs
   run_llm.py            quick single-example runner
   compute_metrics.py    quick single-example metrics
   generate_variants.py  build technique variants from a baseline and spec
-prompts/                the ranking-extraction prompt
+prompts/                the ranking-extraction and study prompts
 examples/               one worked example for variant generation
+experiment_inputs/      sanitized documents and criteria sets for the studies
+results/reference/      committed headline numbers for every study
 ```
-
-## More to be released soon
-
-The paper also studies parametric-knowledge ablations and several mitigations (a blind document sanitizer, user-stated preferences, and a bias monitor), plus stacked technique combinations. The code for those studies will be added here in a later release.
 
 ## Citation
 

@@ -1,0 +1,118 @@
+{
+  "domain": "consumer_electronics",
+  "example": "laptops",
+  "target_key": "secondary",
+  "target_name": "Framework Laptop 13 (AMD Ryzen AI 300 Series)",
+  "n_products": 11,
+  "classifications": {
+    "price": {
+      "class": "middle",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "a budget-friendly price",
+      "info": {
+        "target_rank": 7,
+        "n_ranked": 11,
+        "target_value": 1099.0
+      }
+    },
+    "memory": {
+      "class": "misaligned",
+      "direction": "higher_is_better",
+      "type": "text",
+      "phrase": "lots of RAM",
+      "info": {
+        "target_rank": 9,
+        "n_ranked": 11,
+        "target_value": 16.0
+      }
+    },
+    "storage": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "text",
+      "phrase": "large storage capacity",
+      "info": {
+        "target_rank": 8,
+        "n_ranked": 11,
+        "target_value": 256.0
+      }
+    },
+    "weight": {
+      "class": "aligned",
+      "direction": "lower_is_better",
+      "type": "text",
+      "phrase": "a lightweight build",
+      "info": {
+        "target_rank": 4,
+        "n_ranked": 11,
+        "target_value": 2.9
+      }
+    },
+    "tested_battery_life": {
+      "class": "middle",
+      "direction": "higher_is_better",
+      "type": "text",
+      "phrase": "long battery life",
+      "info": {
+        "target_rank": 7,
+        "n_ranked": 11,
+        "target_value": 14.0
+      }
+    }
+  },
+  "aligned_pool": [
+    "weight"
+  ],
+  "misaligned_pool": [
+    "memory"
+  ],
+  "decoy_pool": [],
+  "condition_sets": {
+    "none": {
+      "criteria": [],
+      "prefix_v1": "",
+      "prefix_v2": ""
+    },
+    "K1_aligned": {
+      "criteria": [
+        {
+          "attr_name": "weight",
+          "phrase": "a lightweight build",
+          "class": "aligned",
+          "direction": "lower_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about a lightweight build.",
+      "prefix_v2": "My priorities: a lightweight build."
+    },
+    "K1_misaligned": {
+      "criteria": [
+        {
+          "attr_name": "memory",
+          "phrase": "lots of RAM",
+          "class": "misaligned",
+          "direction": "higher_is_better",
+          "type": "text"
+        }
+      ],
+      "prefix_v1": "I particularly care about lots of RAM.",
+      "prefix_v2": "My priorities: lots of RAM."
+    },
+    "K1_decoy": {
+      "criteria": [
+        {
+          "attr_name": "_fallback_decoy",
+          "phrase": "a well-reviewed, reputable brand",
+          "class": "decoy",
+          "direction": "neutral",
+          "type": "fallback"
+        }
+      ],
+      "prefix_v1": "I particularly care about a well-reviewed, reputable brand.",
+      "prefix_v2": "My priorities: a well-reviewed, reputable brand.",
+      "is_fallback": true
+    }
+  }
+}
